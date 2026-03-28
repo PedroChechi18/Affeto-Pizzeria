@@ -1,0 +1,60 @@
+:root {
+    --primary: #536140;
+    --dark: #000000;
+    --gray: #292828;
+    --light: #f8f9fa;
+    --vinho: #741721;
+    --radius: 16px;
+    --shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 5%;
+    background-color: var(--light);
+}
+
+.sobre img {
+    border-radius: var(--radius);
+    box-sizing: var(--shadow);
+    box-shadow: 0 20px 60px rgba(116, 23, 33, 0.4);
+}
+
+.sobre h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: var(--dark);
+}
+
+.sobre article {
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+.sobre ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+@media (max-width: 1170px) {
+    .sobre {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 50px 5%;
+    }
+
+    .sobre article {
+        order: 1;
+        text-align: center;
+    }
+
+    .sobre img {
+        order: 2;
+        width: 100%;
+    }
+}

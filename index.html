@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/style/styles.css">
+    <link rel="stylesheet" href="src/style/header.css">
+    <link rel="stylesheet" href="src/style/article.css">
+    <link rel="stylesheet" href="src/style/cardapio.css">
+    <link rel="stylesheet" href="src/style/sobre.css">
+    <link rel="stylesheet" href="src/style/localizacao.css">
+    <link rel="stylesheet" href="src/style/cta.css">
+    <link rel="stylesheet" href="src/style/footer.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <link rel="shortcut icon" href="img/afettologo 2.jpeg" type="image/x-icon">
+
+    <title>Affeto Pizzeria</title>
+</head>
+
+<body>
+    <header>
+
+        <nav id="navbar">
+            <a href="#" class="logotipo">
+                <img src="img/afettologo.jpg" alt="logo" class="footherlogo">
+                <span>Affeto pizzeria</span>
+            </a>
+
+            <ul id="nav_list">
+                <li class="nav-item active"><a href="#">Ínicio</a></li>
+                <li class="nav-item"><a href="#cardapio">Cardápio</a></li>
+                <li class="nav-item"><a href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a href="#localizacao">Localização</a></li>
+                <li class="nav-item"><a href="#contato">Contato</a></li>
+            </ul>
+
+            <a href="https://menu.beefood.com.br/affetogourmetpizzeria/" class="btn-default" target="_blank" rel="noopener noreferrer">Peça aqui</a>
+
+            <a id="mobile_btn-default"> <i class="fa-solid fa-bars"></i></a>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item"><a href="#">Ínicio</a></li>
+                <li class="nav-item"><a href="#cardapio">Cardápio</a></li>
+                <li class="nav-item"><a href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a href="#localizacao">Localização</a></li>
+                <li class="nav-item"><a href="#contato">Contato</a></li>
+            </ul>
+
+            <a href="https://menu.beefood.com.br/affetogourmetpizzeria/" class="btn-default" target="_blank" rel="noopener noreferrer">Peça aqui</a>
+        </div>
+    </header>
+
+    <section id="home" class="hero-wrapper">
+        <article class="hero">
+            <div>
+                <h1>A melhor pizzeria de sorocaba e região</h1>
+                <p>Somos uma pizeria especializada em pizzas agridoces, visando sempre a qualidade de nossos
+                    ingredientes para um melhor experiencia á nossos clientes </p>
+                <nav class="hero-buttons">
+                    <a href="#cardapio" class="btn-default">Ver cardápio</a>
+                    <a href="https://menu.beefood.com.br/affetogourmetpizzeria/" class="btn-default" target="_blank" rel="noopener noreferrer">Peça aqui</a>
+                    <a href="https://wa.me/message/ISWDYOOKUQVHE1" class="btn-default" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                </nav>
+                <ul class="hero-stats">
+                    <li>
+                        <strong>+500</strong>Cliente felizes
+                    </li>
+                    <li>
+                        <strong>4.9</strong>Avaliação ⭐
+                    </li>
+                    <li>
+                        <strong>50min</strong>Entrega média
+                    </li>
+                </ul>
+            </div>
+            <img src="img/affetohome.jpeg" alt="Pizza">
+        </article>
+    </section>
+
+    <section id="cardapio" class="cardapio">
+        <h2>Nosso Cardápio</h2>
+        <p>Escolha seu favorito e faça seu pedido pelo nosso sistema</p>
+
+        <ul class="menu-grid">
+
+            <li>
+                <img src="img/Pizza Affeto.png" alt="Pizza Affeto">
+                <h3>Affeto</h3>
+                <p>Molho de tomate, mussarela, peito de peru, cream cheese, tomate cereja, pimenta biquinho, manjericão
+                    fresco e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Amendoas ao Pesto.png" alt="Pizza Amêndoas ao Pesto">
+                <h3>Amêndoas ao Pesto</h3>
+                <p>Molho de tomate, mussarela, parmesão, tomate cereja, amêndoas laminadas e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Apricot (Agridoce).png" alt="Pizza Apricot (Agridoce)">
+                <h3>Apricot (Agridoce)</h3>
+                <p>Molho de tomate, mussarela, peito de peru, catupiry, parmesão, geleia de damasco, alho frito,
+                    manjericão fresco e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Bacon em Tiras.png" alt="Pizza Bacon em Tiras">
+                <h3>Bacon em Tiras</h3>
+                <p>Molho de tomate, mussarela, bacon em tiras, cebola roxa, azeitonas pretas fatiadas e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Brócolis ao Alho Frito.png" alt="Pizza Brócolis ao Alho Frito">
+                <h3>Brócolis ao Alho Frito</h3>
+                <p>Molho de tomate, catupiry, mussarela, brócolis, bacon em cubos, azeitonas pretas fatiadas, alho frito
+                    e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 91,90</span>
+                    <span>Pizza Broto: R$ 80,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza de Calabresa.png" alt="Pizza Calabresa">
+                <h3>Calabresa</h3>
+                <p>Molho de tomate, mussarela, calabresa fatiada, cebola roxa, azeitonas pretas fatiadas e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 86,90</span>
+                    <span>Pizza Broto: R$ 75,90</span>
+                </div>
+            </li>
+            <li>
+                <img src="img/Pizza Calabresa com Bacon.png" alt="Pizza Calabresa com Bacon">
+                <h3>Calabresa com Bacon</h3>
+                <p>Molho de tomate, mussarela, calabresa fatiada, bacon em cubos, cebola roxa e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 91,90</span>
+                    <span>Pizza Broto: R$ 80,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Caprese.png" alt="Pizza Caprese">
+                <Span class="badge">Mais vendido</Span>
+                <h3>Caprese</h3>
+                <p>Molho de tomate, mussarela, provolone, mussarela de búfala, tomate cereja, molho pesto e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Capri (Agridoce).png" alt="Pizza Capri (Agridoce)">
+                <Span class="badge">Mais vendido</Span>
+                <h3>Capri (Agridoce)</h3>
+                <p>Molho de tomate, catupiry, mussarela, calabresa ralada, bacon em cubos, tomate cereja, geleia de
+                    pimenta com alho caramelizado e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza de Catupiry.png" alt="Pizza Catupiry">
+                <Span class="badge">Novidade</Span>
+                <h3>Catupiry</h3>
+                <p>Molho de tomate, uma camada generosa de catupiry e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 91,90</span>
+                    <span>Pizza Broto: R$ 80,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="" alt=".">
+                <h3>Carne Seca</h3>
+                <p>Molho de tomate, mussarela, carne seca, cream cheese, cebolinha e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 45,99</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Cinco Queijos.png" alt="Pizza Cinco Queijos">
+                <h3>Cinco Queijos</h3>
+                <p>Molho de tomate, mussarela, parmesão, provolone, catupiry, gorgonzola e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Contrafilé.png" alt="Pizza Contrafilé">
+                <h3>Contrafilé</h3>
+                <p>Molho de tomate, contrafilé, catupiry, mussarela, cebola roxa e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Frango com Catupiry.png" alt="Pizza Frango com Catupiry">
+                <h3>Frango com Catupiry</h3>
+                <p>Molho de tomate, frango, catupiry, mussarela, milho e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 86,90</span>
+                    <span>Pizza Broto: R$ 75,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Frango com Palmito.png" alt="Pizza Frango com Palmito">
+                <h3>Frango com Palmito</h3>
+                <p>Molho de tomate, mussarela, frango, palmito, tomate cereja e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 86,90</span>
+                    <span>Pizza Broto: R$ 75,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Frango Especial.png" alt="Pizza Frango Especial">
+                <Span class="badge">Mais vendido</Span>
+                <h3>Frango Especial</h3>
+                <p>Molho de tomate, frango, catupiry, mussarela, palmito, milho, bacon e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 91,90</span>
+                    <span>Pizza Broto: R$ 80,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Florença (Agridoce).png" alt="Pizza Florença (Agridoce)">
+                <h3>Florença (Agridoce)</h3>
+                <p>Molho de tomate, mussarela, frango, cream cheese, pimenta biquinho, geleia de pimenta defumada e
+                    orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 45,99</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Lamore (Agridoce).png" alt="Pizza Lamore (Agridoce)">
+                <Span class="badge">Mais vendido</Span>
+                <h3>Lamore (Agridoce)</h3>
+                <p>Molho de tomate, mussarela, peito de peru, cream cheese, parmesão ralado, geleia de amora, manjericão
+                    e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Lombinho.png" alt="Pizza Lombinho">
+                <Span class="badge">Novidade</Span>
+                <h3>Lombinho</h3>
+                <p>Molho de tomate, mussarela, lombo canadense, catupiry, bacon em cubos, cebola roxa e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Marguerita.png" alt="Pizza Marguerita">
+                <h3>Marguerita</h3>
+                <p>Molho de tomate, mussarela, tomate cereja, parmesão, manjericão fresco e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 86,90</span>
+                    <span>Pizza Broto: R$ 75,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Milho com Catupiry.png" alt="Pizza de Milho com Catupiry">
+                <h3>Milho com Catupiry</h3>
+                <p>Molho de tomate, catupiry, mussarela, milho e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 86,90</span>
+                    <span>Pizza Broto: R$ 75,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza de Palmito.png" alt="Pizza de Palmito">
+                <h3>Palmito</h3>
+                <p>Molho de tomate, mussarela, palmito, milho, cebola roxa e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 86,90</span>
+                    <span>Pizza Broto: R$ 75,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="" alt=".">
+                <h3>Pecatto (Agridoce)</h3>
+                <p>Molho de tomate, mussarela, mussarela de búfala, gorgonzola, nozes trituradas, azeite de trufa branca com mel e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza de Pepperoni.png" alt="Pizza de Pepperoni">
+                <h3>Pepperoni</h3>
+                <p>Molho de tomate, catupiry, mussarela, pepperoni e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pepperoni e Mel (Agridoce).png" alt="Pepperoni e Mel (Agridoce)">
+                <Span class="badge">SAZONAL DE MARÇO</Span>
+                <h3>Pepperoni e Mel (Agridoce)</h3>
+                <p>Molho de tomate, mussarela, parmesão, tomate cereja, amêndoas laminadas e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 99,90</span>
+                    <span>Pizza Broto: R$ 45,99</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="" alt=".">
+                <h3>Peruana</h3>
+                <p>Molho de tomate, mussarela, peito de peru, cream cheese, bacon em cubos e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Pettine.png" alt="Pizza Pettine">
+                <h3>Pettine</h3>
+                <p>Molho de tomate, mussarela, bacon em cubos, azeitonas pretas fatiadas, gorgonzola e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Portuguesa.png" alt="Pizza Portuguesa">
+                <h3>Portuguesa</h3>
+                <p>Molho de tomate, mussarela, presunto, cebola roxa, ovo, azeitonas pretas fatiadas e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 86,90</span>
+                    <span>Pizza Broto: R$ 75,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="" alt=".">
+                <h3>Provolone ao Alho Frito</h3>
+                <p>Molho de tomate, mussarela, provolone ralado, tomate cereja, alho frito e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Quatro Queijos.png" alt="Pizza Quatro Queijos">
+                <h3>Quatro Queijos</h3>
+                <p>Molho de tomate, catupiry, mussarela, provolone, parmesão e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 98,90</span>
+                    <span>Pizza Broto: R$ 87,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Romana (Agridoce).png" alt="Pizza Romana (Agridoce)">
+                <Span class="badge">Mais vendido</Span>
+                <h3>Romana (Agridoce)</h3>
+                <p>Molho de tomate, catupiry, mussarela, provolone, bacon em cubos, mel e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Romeu.png" alt="Pizza Romeu (Agridoce)">
+                <h3>Romeu (Agridoce)</h3>
+                <p>Molho de tomate, mussarela, bacon em tiras, parmesão, creme de goiabada, manjericão fresco e orégano.
+                </p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="" alt=".">
+                <Span class="badge">Mais vendido</Span>
+                <h3>Veneza (Agridoce)</h3>
+                <p>Molho de tomate, mussarela, catupiry, provolone, brie, geleia de frutas vermelhas, manjericão fresco
+                    e orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Verona (Agridoce).png" alt="Pizza Verona (Agridoce)">
+                <h3>Verona (Agridoce)</h3>
+                <p>Molho de tomate, mussarela, bacon em tiras, catupiry, geleia de pimenta defumada, manjericão fresco e
+                    orégano.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 103,90</span>
+                    <span>Pizza Broto: R$ 92,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Tokyo.png" alt="Pizza Tokyo (Agridoce)">
+                <h3>Pizza Tokyo (Agridoce)</h3>
+                <p>Molho de tomate, mussarela, salmão grelhado, cream cheese, cebolinha, molho tarê e gergelim.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 119,90</span>
+                    <span>Pizza Broto: R$ 45,99</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Chocolate com Amêndoas.png" alt="Pizza Chocolate com Amêndoas">
+                <h3>Chocolate com Amêndoas</h3>
+                <p>Creme de leite, chocolate ao leite e amêndoas laminadas.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 69,90</span>
+                    <span>Pizza Broto: R$ 58,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Confete.png" alt="Pizza Confete">
+                <h3>Confete</h3>
+                <p>Creme de leite, chocolate ao leite e confete.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 65,90</span>
+                    <span>Pizza Broto: R$ 52,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Crocante.png" alt="Pizza Crocante">
+                <h3>Crocante</h3>
+                <p>Creme de leite, chocolate ao leite e amendoim triturado.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 65,90</span>
+                    <span>Pizza Broto: R$ 52,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Doce de Leite com Coco.png" alt="Pizza Doce de Leite com Coco">
+                <h3>Doce de Leite com Coco</h3>
+                <p>Creme de leite, doce de leite e coco ralado.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 65,90</span>
+                    <span>Pizza Broto: R$ 52,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Julieta.png " alt="Pizza Julieta">
+                <h3>Julietta</h3>
+                <p>Creme de leite, mussarela e creme de goiabada.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 65,90</span>
+                    <span>Pizza Broto: R$ 52,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Nutella.png " alt="Pizza Nutella">
+                <h3>Nutella</h3>
+                <p>Creme de leite, nutella, e leite em pó.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 69,90</span>
+                    <span>Pizza Broto: R$ 58,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Ovomaltine.png" alt="Pizza Doce Ovomaltine">
+                <h3>Ovomaltine</h3>
+                <p>Creme de leite, creme crocante de ovomaltine e flocos crocantes em pó de ovomaltine.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 69,90</span>
+                    <span>Pizza Broto: R$ 58,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Pistache.png" alt="Pizza Pistache">
+                <h3>Pistache</h3>
+                <p>Creme de leite, creme de pistache e castanha de caju triturada.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 69,90</span>
+                    <span>Pizza Broto: R$ 58,90</span>
+                </div>
+            </li>
+
+            <li>
+                <img src="img/Pizza Prestígio.png" alt="Pizza Prestígio">
+                <h3>Prestígio</h3>
+                <p>Creme de leite, chocolate ao leite e coco ralado.</p>
+                <div class="btn-default preco-botao">
+                    <span>Pizza Grande: R$ 65,90</span>
+                    <span>Pizza Broto: R$ 52,90</span>
+                </div>
+            </li>
+
+        </ul>
+
+    </section>
+
+    <section id="sobre" class="sobre">
+        <img src="img/affetosobre.jpeg" alt="Mesa reunida">
+        <article>
+            <h2>Nossa História</h2>
+            <p>Nascemos em 2024 com a missão de trazer
+                sabores que tocam o coração.
+
+                Trabalhamos com ingredientes frescos,
+                escolhidos a dedo, pensados para
+                oferecer a você e sua família uma
+                verdadeira experiência afetiva.
+
+                Vamos te surpreender com
+                combinações especiais, que vão do
+                salgado ao agridoce, criadas para tornar
+                cada momento ainda mais saboroso.
+
+                Nosso objetivo vai além de apenas servir
+                uma pizza. Queremos criar memórias
+                afetivas, com sabores que fazem você se
+                sentir acolhido.
+
+                Peça a affeto e sinta nosso amor em
+                cada detalhe!</p>
+        </article>
+    </section>
+
+    <section id="localizacao" class="localizacao">
+        <div class="container">
+            <h2>Onde estamos</h2>
+            <div class="info">
+                <p>📍Rua Alameda Jaboticabal, 245-Jardim Saira,Sorocaba-SP</p>
+            </div>
+            <div class="mapa">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.500204186319!2d-47.43660672414753!3d-23.47848615855366!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf611882af38b7%3A0xecc388692b815452!2sAffeto%20Pizzeria!5e0!3m2!1spt-BR!2sbr!4v1768961902324!5m2!1spt-BR!2sbr"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta">
+        <h2>Mais que pizza, é Affeto em cada fatia!</h2>
+        <p>Faça seu pedido agr e receba em casa!</p>
+        <a href="https://menu.beefood.com.br/affetogourmetpizzeria/" class="btn-default btn-light" target="_blank" rel="noopener noreferrer">Peça aqui</a>
+    </section>
+
+    <footer id="contato"">
+        <div id="footer_container">
+        <div>
+            <img src="img/afettologo.jpg" alt="logo" class="footherlogo">
+        </div>
+        <div id="footer_contacts">
+            <section>
+                <h1>Affeto Pizzeria</h1>
+                <p>A melhor pizzeria de Sorocaba</p>
+            </section>
+        </div>
+        </div>
+
+        <div id="footer_content">
+            <ul class="footer-list">
+                <li>
+                    <h3>Resumo</h3>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Ínicio</a>
+                </li>
+                <li>
+                    <a href="#cardapio" class="footer-link">Cardápio</a>
+                </li>
+                <li>
+                    <a href="#sobre" class="footer-link">Sobre</a>
+                </li>
+                <li>
+                    <a href="#localizacao" class="footer-link">Localização</a>
+                </li>
+            </ul>
+
+            <ul class="footer-list">
+                <li>
+                    <h3>Horário</h3>
+                </li>
+                <li>
+                    <div class="footer-link">
+                        <p>De Quarta a domingo</p>
+                        <p>das 18h às 22h</p>
+                    </div>
+                </li>
+            </ul>
+
+            <ul class="footer-list">
+                <li>
+                    <h3>Endereço</h3>
+                </li>
+                <li>
+                    <a href="#localizacao" class="footer-link">📍Rua Alameda Jaboticabal, <br>245 - Jardim Saira,</br>
+                        Sorocaba-SP
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="footer-list">
+                <li>
+                    <h3>Contato</h3>
+                </li>
+                <li>
+                    <a href="https://wa.me/message/ISWDYOOKUQVHE1" class="footer-link" target="_blank" rel="noopener noreferrer">Whatsapp: (15)99165-4242 </a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/affetopizzeria/" class="footer-link" target="_blank" rel="noopener noreferrer">Instagram:
+                        @affetopizzeria</a>
+                </li>
+            </ul>
+
+            <div id="footer_contacts">
+                <h3>Redes sociais:</h3>
+                <div id="footer_social_media">
+                    <a href="https://www.instagram.com/affetopizzeria/" class="footer-link" id="instagram" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/profile.php?id=61558979296800" class="footer-link" id="facebook" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="https://wa.me/message/ISWDYOOKUQVHE1" class="footer-link" id="whatsapp" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div id="footer_copyright">
+            &#169
+            2026 - Todos os direitos reservados
+        </div>
+    </footer>
+
+    <script src="src/javascript/menumobile.js"></script>
+</body>
+
+</html>

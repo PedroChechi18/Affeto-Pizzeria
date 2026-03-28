@@ -1,0 +1,123 @@
+:root {
+    --primary: #536140;
+    --dark: #000000;
+    --gray: #292828;
+    --light: #f8f9fa;
+    --vinho: #741721;
+    --radius: 16px;
+    --shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+
+.hero-wrapper {
+    background: linear-gradient(135deg, #fff9f5, white);
+    padding-top: 0%;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: var(--dark);
+}
+
+.hero p {
+    font-size: 20px;
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+.hero img {
+    border-radius: var(--radius);
+    box-sizing: var(--shadow);
+    border-radius: 35px;
+    box-shadow: 0 20px 60px rgba(116, 23, 33, 0.4);
+    height: 360px;
+    width: 600px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.hero-stats {
+    display: flex;
+    gap: 40px;
+}
+
+.hero-stats li {
+    display: flex;
+    flex-direction: column;
+    color: var(--dark);
+}
+
+.hero-stats span {
+    font-size: 14px;
+    color: var(--dark);
+}
+
+.hero-stats strong {
+    font-size: 28px;
+    color: var(--primary);
+}
+
+
+@media (max-width: 1170px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+        padding: 55px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .hero img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .hero-buttons {
+        flex-direction: row;
+        align-items: normal;
+        font-size: 85%;
+        gap: 10px;
+    }
+
+    .hero-buttons .btn-default {
+        width: 100%;
+        max-width: 280px;
+        text-align: center;
+    }
+
+    .hero-stats {
+        justify-content: center;
+        gap: 24px;
+        flex-wrap: wrap;
+    }
+
+    .hero-stats strong {
+        font-size: 22px;
+    }
+}
